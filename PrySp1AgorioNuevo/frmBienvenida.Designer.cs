@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmBienvenida));
             lblBienvenidos = new Label();
             lblSintepart = new Label();
             SuspendLayout();
@@ -39,12 +40,11 @@
             lblBienvenidos.BorderStyle = BorderStyle.Fixed3D;
             lblBienvenidos.Font = new Font("Segoe UI", 25.8000011F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblBienvenidos.ForeColor = Color.Black;
-            lblBienvenidos.Location = new Point(255, 148);
+            lblBienvenidos.Location = new Point(112, 61);
             lblBienvenidos.Name = "lblBienvenidos";
             lblBienvenidos.Size = new Size(262, 62);
             lblBienvenidos.TabIndex = 0;
             lblBienvenidos.Text = "Bienvenidos";
-            
             // 
             // lblSintepart
             // 
@@ -53,7 +53,7 @@
             lblSintepart.BorderStyle = BorderStyle.Fixed3D;
             lblSintepart.Font = new Font("Segoe UI", 36F, FontStyle.Regular, GraphicsUnit.Point, 0);
             lblSintepart.ForeColor = Color.White;
-            lblSintepart.Location = new Point(199, 253);
+            lblSintepart.Location = new Point(56, 166);
             lblSintepart.Name = "lblSintepart";
             lblSintepart.Size = new Size(388, 83);
             lblSintepart.TabIndex = 1;
@@ -63,10 +63,11 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.FromArgb(255, 128, 128);
-            ClientSize = new Size(800, 450);
+            BackColor = Color.Gainsboro;
+            ClientSize = new Size(500, 303);
             Controls.Add(lblSintepart);
             Controls.Add(lblBienvenidos);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "frmBienvenida";
             Text = "frmBienvenida";
             ResumeLayout(false);
